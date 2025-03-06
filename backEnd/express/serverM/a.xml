@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Company>
+    <Name>Tech Innovations Inc.</Name>
+    <Location>Chuncheon, Gangwon-do</Location>
+    <Employees>
+        <Employee>
+            <ID>001</ID>
+            <FirstName>John</FirstName>
+            <LastName>Doe</LastName>
+            <Position>Software Engineer</Position>
+            <Department>Development</Department>
+            <Salary>70000</Salary>
+        </Employee>
+        <Employee>
+            <ID>002</ID>
+            <FirstName>Jane</FirstName>
+            <LastName>Smith</LastName>
+            <Position>Project Manager</Position>
+            <Department>Management</Department>
+            <Salary>90000</Salary>
+        </Employee>
+        <Employee>
+            <ID>003</ID>
+            <FirstName>Emily</FirstName>
+            <LastName>Johnson</LastName>
+            <Position>UX Designer</Position>
+            <Department>Design</Department>
+            <Salary>65000</Salary>
+        </Employee>
+        <Employee>
+            <ID>004</ID>
+            <FirstName>Michael</FirstName>
+            <LastName>Brown</LastName>
+            <Position>Data Analyst</Position>
+            <Department>Analytics</Department>
+            <Salary>75000</Salary>
+        </Employee>
+    </Employees>
+</Company>

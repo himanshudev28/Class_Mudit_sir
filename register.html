@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            /* background-color: #C68FE6; */
+            background: url(./back.jpg) no-repeat;
+            background-size:cover;
+        }
+        .cont{
+            width: 400px;
+            height: 600px;
+            border: 2px rgb(136, 136, 139) solid;
+            border-radius: 25px;
+            border-radius: 16px;
+            backdrop-filter: blur(5.8px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        h1{
+            text-align: center;
+            color: #16423C;
+        }
+        label{
+            display: block;
+            padding-left: 20px;
+            width: 90%;
+            margin-top: 10px;
+        color: #111111;
+        font-weight: bold;
+        }
+        input{
+            /* display: block; */
+    width: 90%;
+    padding: 20px;
+    margin-bottom: 15px;
+    margin-left: 20px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+        }
+        button {
+    padding: 15px;
+    border-radius: 10px;
+    /* margin-top: 15px;
+    margin-left:20px ;
+    margin-bottom: 15px; */
+    border: none;
+    color: white;
+    cursor: pointer;
+    background-color: #98DED9;
+    /* width: 100%;  */
+    font-size: 16px;
+}
+.wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 20px;
+}
+/* p{
+    text-align: center;
+}
+a{
+    text-align: center;
+} */
+
+    </style>
+</head>
+<body>
+    <div class="cont">
+        <h1>Register</h1>
+        <form action="">
+            <label for="name">Name</label> <br>
+            <input id="name" type="text" placeholder="Enter your Name"><br>
+            <label for="email">Email</label><br>
+            <input id="email" type="email" placeholder="Enter your email">
+            <label for="password">Password</label><br>
+            <input id="password" type="password" placeholder="Enter your password">
+            <div class="wrap">
+                <button>Register</button>
+                <p>Already account</p> <a href="login.html">Login</a>
+            </div>
+        </form>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            background: url(./back.jpg) no-repeat;
+            background-size:cover;
+        }
+        .cont{
+            width: 400px;
+
+            height: 600px;
+            border: 2px rgb(136, 136, 139) solid;
+            border-radius: 25px;
+    border-radius: 16px;
+                box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+                backdrop-filter: blur(5.8px);
+
+                border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        h1{
+            text-align: center;
+            color: #16423C;
+        }
+        label{
+            display: block;
+            padding-left: 20px;
+    width: 90%;
+    margin-top: 10px;
+
+    color: #111111;
+    font-weight: bold;
+        }
+        input{
+    width: 90%;
+    padding: 20px;
+    margin-bottom: 15px;
+    margin-left: 20px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+        }
+       
+        button {
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    background-color: #aee018;
+
+    font-size: 16px;
+}
+.wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 20px;
+}
+    </style>
+</head>
+<body>
+    <div class="cont">
+        <h1>LogIn</h1>
+        <form action="">
+            <label for="email">Email</label> <br>
+            <input id="email" type="text" placeholder="Enter your email"><br>
+            <label for="password">Password</label><br>
+            <input id="password" type="password" placeholder="Enter your password">
+            <div class="wrap">
+                <button>Submit</button>
+                <p>Don't have an account</p> <a href="register.html">Register</a>
+            </div>
+        </form>
+
+    </div>
+</body>
+</html>
